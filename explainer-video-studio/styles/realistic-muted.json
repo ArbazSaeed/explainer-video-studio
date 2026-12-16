@@ -1,0 +1,15 @@
+{
+  "description": "Desaturated, documentary tones, soft gradient shading and cast shadows. Use when the prompt asks for a realistic or news-documentary look.",
+  "c": {
+    "bg": "#2a2f36", "ink": "#eef2f5", "muted": "#9aa5b1",
+    "accent": "#7fb3d5", "highlight": "#d4a24c", "alert": "#c0605a", "ok": "#7aa88a",
+    "body": "#6b7280", "body_light": "#9ca3af", "body_dark": "#374151",
+    "glass": "#3b4a57", "led_on": "#9bd3c4", "led_off": "#3d4b49", "line": "#4b5563",
+    "land": "#3a4147", "land_edge": "#5b6670", "flame": "#e0a870"
+  },
+  "shade": 0.3,
+  "max_line_ratio": 0.0022,
+  "outline_ratio": 0.0012,
+  "shadow_opacity": 0.45,
+  "font_bold": false
+}

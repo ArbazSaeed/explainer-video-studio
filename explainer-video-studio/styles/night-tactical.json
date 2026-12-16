@@ -1,0 +1,15 @@
+{
+  "description": "Near-black background, cyan and amber accents, glowing-free crisp lines. Use for missiles, jets, military and geopolitics maps.",
+  "c": {
+    "bg": "#050a10", "ink": "#e6edf3", "muted": "#7d8b99",
+    "accent": "#22d3ee", "highlight": "#fbbf24", "alert": "#f87171", "ok": "#34d399",
+    "body": "#334155", "body_light": "#475569", "body_dark": "#0f172a",
+    "glass": "#0a1a22", "led_on": "#22d3ee", "led_off": "#0e3340", "line": "#1e293b",
+    "land": "#111a24", "land_edge": "#1f2d3d", "flame": "#fbbf24"
+  },
+  "shade": 0.25,
+  "max_line_ratio": 0.0022,
+  "outline_ratio": 0.0016,
+  "shadow_opacity": 0.4,
+  "font_bold": true
+}

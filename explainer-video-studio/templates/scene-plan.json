@@ -1,0 +1,45 @@
+{
+  "project": {
+    "title": "How a message crosses the ocean",
+    "audience": "general adult, English",
+    "target_seconds": 300,
+    "tolerance_percent": 10,
+    "max_onscreen_words_per_scene": 12,
+    "max_subtitle_words": 4,
+    "shot_seconds": {"min": 2, "max": 8},
+    "storyboard_approved": false,
+    "profile": "profiles/example-channel.md"
+  },
+  "scenes": [
+    {
+      "id": 1,
+      "narration": "Every time you send a message, it travels under the sea.",
+      "duration_s": 6,
+      "idea": "Invisible infrastructure is physical and under the ocean",
+      "hero": "ship laying cable on open sea, wake visible",
+      "shot": "wide",
+      "camera": "slow push-in",
+      "layout": "hero centre",
+      "transition_in": "cold open",
+      "onscreen_text": [],
+      "supporting": ["waterline and wave crests"],
+      "new_vs_previous": "first scene",
+      "qc_passed": false
+    },
+    {
+      "id": 2,
+      "narration": "A cable as thin as a garden hose carries it.",
+      "duration_s": 5,
+      "idea": "The cable is small compared with the ocean",
+      "hero": "macro cross-section of the cable jacket and core",
+      "shot": "macro",
+      "camera": "static",
+      "layout": "full frame",
+      "transition_in": "camera descends through the water",
+      "onscreen_text": [],
+      "supporting": ["seabed sand"],
+      "new_vs_previous": "moves from surface to underwater macro",
+      "qc_passed": false
+    }
+  ]
+}

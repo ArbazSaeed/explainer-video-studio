@@ -1,0 +1,15 @@
+{
+  "description": "Dark navy background, thin precise lines, flat-shaded objects with one light side. Default for explainers and data.",
+  "c": {
+    "bg": "#0f172a", "ink": "#e2e8f0", "muted": "#94a3b8",
+    "accent": "#38bdf8", "highlight": "#f59e0b", "alert": "#ef4444", "ok": "#22c55e",
+    "body": "#475569", "body_light": "#64748b", "body_dark": "#1e293b",
+    "glass": "#0b1d33", "led_on": "#22d3ee", "led_off": "#1e3a4a", "line": "#334155",
+    "land": "#1e293b", "land_edge": "#334155", "flame": "#fb923c"
+  },
+  "shade": 0.22,
+  "max_line_ratio": 0.0025,
+  "outline_ratio": 0.0018,
+  "shadow_opacity": 0.35,
+  "font_bold": true
+}

@@ -1,0 +1,15 @@
+{
+  "description": "Friendly cartoon look: bright sky background, rounded shapes, dark outlines, soft shading. Use for characters and playful explainers.",
+  "c": {
+    "bg": "#bfe6ff", "ink": "#1f2937", "muted": "#334155",
+    "accent": "#2563eb", "highlight": "#f59e0b", "alert": "#dc2626", "ok": "#16a34a",
+    "body": "#60a5fa", "body_light": "#93c5fd", "body_dark": "#2563eb",
+    "glass": "#e0f2fe", "led_on": "#22c55e", "led_off": "#86efac", "line": "#1f2937",
+    "land": "#bbf7d0", "land_edge": "#1f2937", "flame": "#fb923c"
+  },
+  "shade": 0.18,
+  "max_line_ratio": 0.0045,
+  "outline_ratio": 0.0045,
+  "shadow_opacity": 0.25,
+  "font_bold": true
+}
